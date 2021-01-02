@@ -4,7 +4,7 @@
 It is a GitHub action that aims to automate the process of making a portfolio based on the GitHub profile Data and additional information provided by the user.
 
 ### Getting Started
-- [How it Works?](/wiki/How-it-Works%3F)
+- [How it Works?](/kaustubhgupta/PortfolioFy/wiki/How-it-Works%3F)
 - [Setting Up locally]()
 - [Git Actions Parameters]()
 - [Python Backend]()
