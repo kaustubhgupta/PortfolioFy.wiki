@@ -1,10 +1,10 @@
 ### Getting Started
-- [How it Works?]()
-- [Setting Up locally]()
-- [Python Backend]()
-- [Frontend]()
-- [Git Actions Parameters]()
-- [Dockerisation]()
+- [How it Works?](/kaustubhgupta/PortfolioFy/wiki/How-it-Works%3F)
+- [Setting Up locally](/kaustubhgupta/PortfolioFy/wiki/Setting-Up-Locally)
+- [Git Actions Parameters](/kaustubhgupta/PortfolioFy/wiki/Git-Actions-Parameters)
+- [Python Backend](/kaustubhgupta/PortfolioFy/wiki/Python-Backend)
+- [Frontend](/kaustubhgupta/PortfolioFy/wiki/Frontend)
+- [Dockerisation](/kaustubhgupta/PortfolioFy/wiki/Dockerisation)
 
 ### For Contributors
 - [Getting Started with Git]()
