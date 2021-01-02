@@ -13,9 +13,6 @@ The following steps below outline how to make contributions to the existing proj
 ## Step 0: Find/Create an issue(any issue you can work on)
 
 -   Take a look at any Existing Issue you could work on✨ or create your **own** Issues!💡
-    **Note: Issues are assigned on a first come first basis, do check if the issue or language implementation is not claimed by anyone else**
--   While creating your own issues make sure to **fill the template properly otherwise face the consequences of rejection**
--   To tick the particular option in the issue simply add "x" in between the [ ]. For example : [x]
 -   Wait for the `Issue` to be assigned to you, after which you can start working on it.
 -   **Note: Every change in this project should/must have an associated issue.**
 
@@ -117,9 +114,7 @@ $ git push -u origin Branch_Name
 ## Step 7: Create a pull Request
 
 -   Next step would be to create a pull request. 
--   Make sure to **fill the template properly otherwise face the consequences of rejection**
--   To tick the particular option in the issue simply add "x" in between the [ ]. For example : [x]
--   Now wait for mentors to review your code and make changes if suggested!
+-   Now wait for Mentors and Project admins to review your code and make changes if suggested!
 
 ![pull-request](https://github.com/kaustubhgupta/PortfolioFy/blob/main/images/pull-request.jpg)
 
