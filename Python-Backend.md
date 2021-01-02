@@ -1,6 +1,6 @@
-### genenrate_index.py
+### generate_index.py
 
-This file is the entry point of this action. It takes in the inputs for [parameters]() and depending upon that passes the data to the HTML renders.
+This file is the entry point of this action. It takes in the inputs for [parameters](https://github.com/kaustubhgupta/PortfolioFy/wiki/Git-Actions-Parameters) and depending upon that passes the data to the HTML renders.
 
 ### themes/level_{num}
 
@@ -16,4 +16,4 @@ This file contains all levels of blog entry functions. As this is an optional pa
 
 ### functions/addHackathon.py
 
-It has the same functionality as addBlogs.py. Only difference is of replacement comment: `<!-- HACKATHON-ENTRY -->`. You are free to customize the CSS and HTML tags here.
+It has the same functionality as addBlogs.py. The only difference is of replacement comment: `<!-- HACKATHON-ENTRY -->`. You are free to customize the CSS and HTML tags here.
