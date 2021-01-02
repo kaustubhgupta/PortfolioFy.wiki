@@ -12,7 +12,7 @@ It is a GitHub action that aims to automate the process of making a portfolio ba
 - [Dockerisation](/kaustubhgupta/PortfolioFy/wiki/Dockerisation)
 
 ### For Contributors
-- [Contribution Guide]()
+- [Contribution Guide](/kaustubhgupta/PortfolioFy/wiki/Contribution-Guide)
 - [What are GitHub actions?]()
 - [What is an API?]()
 - [Introduction to Dockers]()
