@@ -8,11 +8,14 @@ It is a GitHub action that aims to automate the process of making a portfolio ba
 - [Setting Up locally]()
 - [Python Backend]()
 - [Frontend]()
+- [Git Actions Parameters]()
+- [Dockerisation]()
 
 ### For Contributors
 - [Getting Started with Git]()
 - [What are GitHub actions?]()
 - [What is an API?]()
+- [Introduction to Dockers[()
 - [Contribution Guide]()
 
 
