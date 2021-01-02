@@ -3,11 +3,14 @@
 - [Setting Up locally]()
 - [Python Backend]()
 - [Frontend]()
+- [Git Actions Parameters]()
+- [Dockerisation]()
 
 ### For Contributors
 - [Getting Started with Git]()
 - [What are GitHub actions?]()
 - [What is an API?]()
+- [Introduction to Dockers]()
 - [Contribution Guide]()
 
 ### Featured Content
