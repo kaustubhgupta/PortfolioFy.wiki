@@ -6,9 +6,9 @@ It is a GitHub action that aims to automate the process of making a portfolio ba
 ### Getting Started
 - [How it Works?]()
 - [Setting Up locally]()
+- [Git Actions Parameters]()
 - [Python Backend]()
 - [Frontend]()
-- [Git Actions Parameters]()
 - [Dockerisation]()
 
 ### For Contributors
