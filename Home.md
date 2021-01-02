@@ -22,3 +22,6 @@ It is a GitHub action that aims to automate the process of making a portfolio ba
 ### Featured Content
 - [GitHub Action That Automates Portfolio Generation](https://towardsdatascience.com/github-action-that-automates-portfolio-generation-bc15835862dc) - Medium Blog
 - [YouTube Video Guide & Demo](https://youtu.be/uIQhIdErYSk) - By [Mihir Rabade](https://github.com/MRDGH2821)
+
+### Live Examples
+- [Creator Portfolio](https://kaustubhgupta.github.io/)
