@@ -7,7 +7,7 @@ It is a GitHub action that aims to automate the process of making a portfolio ba
 - [How it Works?](/kaustubhgupta/PortfolioFy/wiki/How-it-Works%3F)
 - [Setting Up locally](/kaustubhgupta/PortfolioFy/wiki/Setting-Up-Locally)
 - [Git Actions Parameters](/kaustubhgupta/PortfolioFy/wiki/Git-Actions-Parameters)
-- [Python Backend]()
+- [Python Backend](/kaustubhgupta/PortfolioFy/wiki/Python-Backend)
 - [Frontend]()
 - [Dockerisation]()
 
